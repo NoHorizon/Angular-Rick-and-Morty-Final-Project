@@ -1,9 +1,9 @@
-import { NgModule } from '@angular/core';
+import { NgModule, provideZoneChangeDetection } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing.module';
 import { FormsModule } from '@angular/forms';
-import { HttpClientModule } from '@angular/common/http';
+import { provideHttpClient } from '@angular/common/http';
 import { AppComponent } from './app.component';
 // My components
 import { NavbarComponent } from './components/navbar/navbar.component';
@@ -23,8 +23,8 @@ import { AltersComponent } from './components/alters/alters.component';
     HomeComponent,
     AltersComponent,
   ],
-  imports: [BrowserModule, AppRoutingModule, FormsModule, HttpClientModule],
-  providers: [],
+  imports: [BrowserModule, AppRoutingModule, FormsModule],
+  providers: [provideZoneChangeDetection(), provideHttpClient()],
   bootstrap: [AppComponent],
 })
 export class AppModule {}

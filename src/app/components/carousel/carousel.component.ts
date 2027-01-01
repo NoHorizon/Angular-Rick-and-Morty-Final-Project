@@ -1,8 +1,10 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
 import { RickAndMortyApiService } from '../../services/rick-and-morty.service';
 
 @Component({
   selector: 'app-carousel',
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './carousel.component.html',
   styleUrls: ['./carousel.component.css'],
 })

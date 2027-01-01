@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 
 import { RickAndMortyApiService } from '../../services/rick-and-morty.service';
 
 @Component({
   selector: 'app-card',
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './card.component.html',
   styleUrls: ['./card.component.css'],
 })
