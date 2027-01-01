@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 
 import { RickAndMortyApiService } from '../../services/rick-and-morty.service';
 
 @Component({
   selector: 'app-alters',
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './alters.component.html',
   styleUrls: ['./alters.component.css'],
 })
